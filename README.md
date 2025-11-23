@@ -1,10 +1,10 @@
-# FREd - Facial Emotion Recognition Demo
+# FREd - Facial Emotion Recognition
 
-## 🎭 Live Demo
-**[View Live Demo](https://neellohitdasgupta.github.io/FREd/)**
+## 🎭 Live 
+**[View Live](https://neellohitdasgupta.github.io/FREd/)**
 
 ## Overview
-FREd is a real-time facial emotion recognition system designed for classroom engagement monitoring. This demo showcases the core functionality using browser-based camera access and simulated emotion detection.
+FREd is a real-time facial emotion recognition system designed for classroom engagement monitoring. This project showcases the core functionality using browser-based camera access and simulated emotion detection.
 
 ## 🚀 Features
 - **Real-time Camera Access**: Uses browser WebRTC API for live video feed
@@ -126,4 +126,5 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - GitHub: [Neellohitdasgupta](https://github.com/Neellohitdasgupta)
 
 ---
+
 *Built with 🎭 for enhanced learning experiences through emotion recognition*
